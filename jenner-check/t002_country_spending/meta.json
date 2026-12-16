@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_country_spending",
+  "source_file": "sql_assignment.sas",
+  "source_blob_sha": "5411ebff72b03238545685cf35b0bca8e42a83c0",
+  "source_commit": "b6c58dce122a5c87a5c8d6f614a27bd4bf458bcf",
+  "notes": "Their PROC SQL, unchanged (queries 7-9: spending and sales per country, customer count); sample Chinook tables added as datalines in place of the local libname path."
+}

@@ -1,0 +1,29 @@
+                                            Average spending per Country (7)    09:14 Wednesday, December 16, 2026     1
+
+country     Average_Sales_per_clients
+-------------------------------------
+Brazil                         $13.86
+Germany                         $5.94
+Canada                          $5.61
+USA                             $4.62
+France                          $4.46
+India                           $3.96
+Chile                           $1.98
+
+                                             Sales details per Country (8)      09:14 Wednesday, December 16, 2026     2
+
+country     Customers  Invoices     Sales  Percentage_on_global_Sales
+---------------------------------------------------------------------
+Canada              2         6    $16.83  0.75%
+USA                 2         4    $13.86  0.62%
+Brazil              1         2    $13.86  0.62%
+France              2         3     $8.91  0.4%
+Germany             1         2     $5.94  0.27%
+India               1         2     $3.96  0.18%
+Chile               1         1     $1.98  0.09%
+
+                                                Number of customers (9)         09:14 Wednesday, December 16, 2026     3
+
+
+--------
+      10
