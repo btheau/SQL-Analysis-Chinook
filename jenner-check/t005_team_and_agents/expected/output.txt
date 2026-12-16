@@ -1,0 +1,20 @@
+                                                   Team details (23)            09:14 Wednesday, December 16, 2026     1
+
+title                 NumberofEmployee
+--------------------------------------
+IT_Manager                           1
+Sales_Support_Agent                  3
+
+                                         Sales per country and Sales Agent (24)                                        2
+                                                                                09:14 Wednesday, December 16, 2026
+
+country     employeeid  NumberofSales     Sales
+-----------------------------------------------
+Brazil               5              1    $13.86
+Canada               3              3    $16.83
+Chile                5              1     $1.98
+France               3              1     $0.99
+France               5              1     $7.92
+Germany              3              1     $5.94
+India                4              1     $3.96
+USA                  4              3    $13.86

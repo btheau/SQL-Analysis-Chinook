@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-16T09:14:40.860441Z",
+  "_captured_run_id": "r_5caddcdca26545239a5ca298987845ea",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set C.CUSTOMERS has 10 observations and 4 variables.",
+    "NOTE: The data set C.INVOICES has 12 observations and 4 variables.",
+    "NOTE: The data set C.INVOICE_ITEMS has 20 observations and 5 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,57 @@
+                                             Sales per months and years (1)     09:14 Wednesday, December 16, 2026     1
+
+   month      year     Sales
+----------------------------
+       1      2009     $3.96
+       2      2009     $5.94
+       3      2009     $1.98
+       3      2010    $22.77
+       1      2011     $0.99
+       6      2011    $11.88
+       1      2012     $5.94
+       2      2012     $1.98
+       3      2012     $6.93
+       1      2013     $2.97
+
+                                          Average per months and years (1 bis)  09:14 Wednesday, December 16, 2026     2
+
+
+--------
+   6.534
+
+                                                  Sales per years (2)           09:14 Wednesday, December 16, 2026     3
+
+    year     Sales
+------------------
+    2009    $11.88
+    2010    $22.77
+    2011    $12.87
+    2012    $14.85
+    2013     $2.97
+
+                                            Average sales per years (2 bis)     09:14 Wednesday, December 16, 2026     4
+
+
+--------
+  13.068
+
+                                                  Sales per months (3)          09:14 Wednesday, December 16, 2026     5
+
+   month     Sales
+------------------
+       1    $13.86
+       2     $7.92
+       3    $31.68
+       6    $11.88
+
+                                            Average sales per months (3 bis)    09:14 Wednesday, December 16, 2026     6
+
+
+--------
+  16.335
+
+                                                    Total Sales (4)             09:14 Wednesday, December 16, 2026     7
+
+   Sales
+--------
+  $65.34

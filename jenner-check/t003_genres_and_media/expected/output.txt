@@ -1,0 +1,28 @@
+                                                 Sales per Genres (16)          09:14 Wednesday, December 16, 2026     1
+
+name          Purchases     Sales  level
+----------------------------------------
+Rock                  9    $22.77  Low
+Jazz                  4    $15.84  Low
+Metal                 4    $14.85  Low
+Latin                 3    $11.88  Low
+
+                                                  Genres summary (17)           09:14 Wednesday, December 16, 2026     2
+
+level  Number_of_Genres  Total_Sales  Percentage
+------------------------------------------------
+Low                   4       $65.34           0
+
+                                                 Tracks purchased (18)          09:14 Wednesday, December 16, 2026     3
+
+Purchases    Number
+-------------------
+1 times           8
+2 times           5
+
+                                                 Media types sales (19)         09:14 Wednesday, December 16, 2026     4
+
+name                      Number_of_purchases     Sales  Level
+--------------------------------------------------------------
+MPEG audio file                            14    $45.54  Low
+Protected AAC file                          6    $19.80  Low
